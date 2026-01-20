@@ -11,7 +11,7 @@ import {
 import { toast } from "react-toastify";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyADZGL8ns7PIq2Jm6Snpcm2y1EXQJtzpBY",
+  apiKey: "",
   authDomain: "netflix-clone-53ef8.firebaseapp.com",
   projectId: "netflix-clone-53ef8",
   storageBucket: "netflix-clone-53ef8.firebasestorage.app",
